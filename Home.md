@@ -1,12 +1,12 @@
 Welcome to the android-gcm wiki!
 
 
-# DB design
+DB design
 xxxxlinkxxx
 
-# Coding convention
+Coding convention
 xxxxlinkxxx
 
 
-# Test spec
+Test spec
 xxxxlinkxxx
